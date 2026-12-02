@@ -22,10 +22,10 @@ photomontages, carnets de photomontages, cartographie, analyses de visibilité�
 
 ## Projets personnels
 
+- 🌬️ **[Éoliennes terrestres en Bretagne](https://gabriel-philippe.github.io/eoliennes-bretagne/)** : carte interactive des mâts et de l'état des parcs (en exploitation, en construction, en instruction), puissance par département. Données DREAL Bretagne par flux WFS, contrôle qualité des coordonnées, R et Leaflet. [Code source](https://github.com/Gabriel-Philippe/eoliennes-bretagne)
 - 🚴 *À venir* : analyse et cartographie de mes sorties vélo (R, QGIS)
 
 ## Me contacter
 
 Ouvert aux opportunités en géomatique et SIG, à Rennes et alentours.
 
-[LinkedIn](https://www.linkedin.com/in/gabriel-philippe22)
